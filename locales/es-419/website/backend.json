@@ -2552,8 +2552,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "El ejecutor de pruebas de %{track_title}",
         "health_exemplar": "Implementa la última versión de la especificación.",
-        "health_healthy": "Se podría actualizar de la versión %{current_version} a la %{target_version}.",
-        "health_needs_attention": "Se debería actualizar de la versión %{current_version} a la %{target_version}.",
+        "health_healthy": "Se podría actualizar para agregar la funcionalidad task_ids.",
+        "health_needs_attention": "Se debería actualizar para agregar la funcionalidad results_per_test.",
         "health_missing": "Todavía no se ha implementado el ejecutor de pruebas.",
         "iterations_tested": {
           "one": "Se ha probado 1 iteración.",
@@ -2768,7 +2768,10 @@
         "total_test_runner_runs_label": "Total de ejecuciones del Test Runner",
         "test_run_pass_rate_label": "Tasa de aprobación de las ejecuciones de prueba",
         "test_run_fail_rate_label": "Tasa de fallo de las ejecuciones de prueba",
-        "test_run_error_rate_label": "Tasa de error de las ejecuciones de prueba"
+        "test_run_error_rate_label": "Tasa de error de las ejecuciones de prueba",
+        "test_features_label": "Funcionalidades de prueba:",
+        "program_features_label": "Funcionalidades del programa:",
+        "no_features": "Ninguna"
       },
       "index_test_runner": {
         "test_runner_heading": "Test Runner",
@@ -2782,7 +2785,10 @@
         "total_test_runner_runs_label": "Total de ejecuciones del Test Runner",
         "test_run_pass_rate_label": "Tasa de aprobación de las ejecuciones de prueba",
         "test_run_fail_rate_label": "Tasa de fallo de las ejecuciones de prueba",
-        "test_run_error_rate_label": "Tasa de error de las ejecuciones de prueba"
+        "test_run_error_rate_label": "Tasa de error de las ejecuciones de prueba",
+        "test_features_label": "Funcionalidades de prueba:",
+        "program_features_label": "Funcionalidades del programa:",
+        "no_features": "Ninguna"
       }
     },
     "concepts": {

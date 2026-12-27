@@ -1161,8 +1161,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "O executor de testes de %{track_title}",
         "health_exemplar": "Implementa a versão mais recente da especificação.",
-        "health_healthy": "Pode ser atualizado da versão %{current_version} para a versão %{target_version}.",
-        "health_needs_attention": "Deve ser atualizado da versão %{current_version} para a versão %{target_version}.",
+        "health_healthy": "Pode ser atualizado para adicionar a funcionalidade task_ids.",
+        "health_needs_attention": "Deve ser atualizado para adicionar a funcionalidade results_per_test.",
         "health_missing": "O executor de testes ainda não foi implementado.",
         "iterations_tested": {
           "one": "1 iteração foi testada.",
@@ -1269,7 +1269,10 @@
         "total_test_runner_runs_label": "Total de Execuções do Test Runner",
         "test_run_pass_rate_label": "Taxa de Execuções Bem-Sucedidas",
         "test_run_fail_rate_label": "Taxa de Execuções Falhadas",
-        "test_run_error_rate_label": "Taxa de Execuções com Erro"
+        "test_run_error_rate_label": "Taxa de Execuções com Erro",
+        "test_features_label": "Funcionalidades dos testes:",
+        "program_features_label": "Funcionalidades do programa:",
+        "no_features": "Nenhuma"
       },
       "analyzer_tooltip": {
         "analyzer_title": "O analisador de %{track_title}",
@@ -1338,7 +1341,10 @@
         "total_test_runner_runs_label": "Total de Execuções do Test Runner",
         "test_run_pass_rate_label": "Taxa de Execuções Bem-Sucedidas",
         "test_run_fail_rate_label": "Taxa de Execuções Falhadas",
-        "test_run_error_rate_label": "Taxa de Execuções com Erro"
+        "test_run_error_rate_label": "Taxa de Execuções com Erro",
+        "test_features_label": "Funcionalidades dos testes:",
+        "program_features_label": "Funcionalidades do programa:",
+        "no_features": "Nenhuma"
       },
       "syllabus_tooltip": {
         "syllabus_title": "O syllabus de %{track_title}",

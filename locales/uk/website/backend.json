@@ -166,7 +166,10 @@
         "total_test_runner_runs_label": "Усього запусків тест-раннера",
         "test_run_pass_rate_label": "Відсоток успішних запусків тестів",
         "test_run_fail_rate_label": "Відсоток невдалих запусків тестів",
-        "test_run_error_rate_label": "Відсоток запусків тестів із помилкою"
+        "test_run_error_rate_label": "Відсоток запусків тестів із помилкою",
+        "test_features_label": "Можливості тестів:",
+        "program_features_label": "Можливості програми:",
+        "no_features": "Немає"
       },
       "index_test_runner": {
         "test_runner_heading": "Тест-раннер",
@@ -180,7 +183,10 @@
         "total_test_runner_runs_label": "Загальна кількість запусків Test Runner",
         "test_run_pass_rate_label": "Частка успішних тестових запусків",
         "test_run_fail_rate_label": "Частка невдалих тестових запусків",
-        "test_run_error_rate_label": "Частка тестових запусків із помилками"
+        "test_run_error_rate_label": "Частка тестових запусків із помилками",
+        "test_features_label": "Можливості тестів:",
+        "program_features_label": "Можливості програми:",
+        "no_features": "Немає"
       },
       "show": {
         "meta_description": "Дізнатися про вплив і статус %{track_title} на Exercism.",
@@ -328,8 +334,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "Тестовий раннер %{track_title}",
         "health_exemplar": "Реалізує найновішу версію специфікації.",
-        "health_healthy": "Можна оновити з версії %{current_version} до %{target_version}.",
-        "health_needs_attention": "Потрібно оновити з версії %{current_version} до %{target_version}.",
+        "health_healthy": "Можна оновити, щоб додати можливість task_ids.",
+        "health_needs_attention": "Потрібно оновити, щоб додати можливість results_per_test.",
         "health_missing": "Тестовий раннер ще не реалізовано.",
         "iterations_tested": {
           "one": "%{count} ітерацію перевірено.",

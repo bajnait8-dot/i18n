@@ -1021,7 +1021,10 @@
         "total_test_runner_runs_label": "Total de execuções do Test Runner",
         "test_run_pass_rate_label": "Taxa de execuções aprovadas",
         "test_run_fail_rate_label": "Taxa de execuções com falha",
-        "test_run_error_rate_label": "Taxa de execuções com erro"
+        "test_run_error_rate_label": "Taxa de execuções com erro",
+        "test_features_label": "Funcionalidades de teste:",
+        "program_features_label": "Funcionalidades do programa:",
+        "no_features": "Nenhuma"
       },
       "index_test_runner": {
         "test_runner_heading": "Test Runner",
@@ -1035,7 +1038,10 @@
         "total_test_runner_runs_label": "Total de execuções do Test Runner",
         "test_run_pass_rate_label": "Taxa de execuções aprovadas",
         "test_run_fail_rate_label": "Taxa de execuções com falha",
-        "test_run_error_rate_label": "Taxa de execuções com erro"
+        "test_run_error_rate_label": "Taxa de execuções com erro",
+        "test_features_label": "Funcionalidades de teste:",
+        "program_features_label": "Funcionalidades do programa:",
+        "no_features": "Nenhuma"
       },
       "analyzer_tooltip": {
         "analyzer_title": "O analisador de %{track_title}",
@@ -1155,8 +1161,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "O test runner da trilha %{track_title}",
         "health_exemplar": "Implementa a versão mais recente da especificação.",
-        "health_healthy": "Pode ser atualizado da versão %{current_version} para a versão %{target_version}.",
-        "health_needs_attention": "Deveria ser atualizado da versão %{current_version} para a versão %{target_version}.",
+        "health_healthy": "Pode ser atualizado para adicionar a funcionalidade task_ids.",
+        "health_needs_attention": "Deveria ser atualizado para adicionar a funcionalidade results_per_test.",
         "health_missing": "O test runner ainda não foi implementado.",
         "iterations_tested": {
           "one": "1 iteração foi testada.",

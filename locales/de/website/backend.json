@@ -1313,7 +1313,10 @@
         "test_run_pass_rate_label": "Bestehensquote der Testläufe",
         "test_run_fail_rate_label": "Fehlschlagquote der Testläufe",
         "test_run_error_rate_label": "Fehlerquote der Testläufe",
-        "test_runner_heading": "Test Runner"
+        "test_runner_heading": "Test Runner",
+        "test_features_label": "Test-Features:",
+        "program_features_label": "Programm-Features:",
+        "no_features": "Keine"
       },
       "index_test_runner": {
         "test_runner_heading": "Test Runner",
@@ -1327,7 +1330,10 @@
         "total_test_runner_runs_label": "Test Runner-Durchläufe insgesamt",
         "test_run_pass_rate_label": "Bestehensquote der Testläufe",
         "test_run_fail_rate_label": "Fehlschlagquote der Testläufe",
-        "test_run_error_rate_label": "Fehlerquote der Testläufe"
+        "test_run_error_rate_label": "Fehlerquote der Testläufe",
+        "test_features_label": "Test-Features:",
+        "program_features_label": "Programm-Features:",
+        "no_features": "Keine"
       },
       "show_syllabus": {
         "concepts_taught_summary": "%{count} vermittelte Konzepte",
@@ -1425,8 +1431,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "Der Test-Runner für %{track_title}",
         "health_exemplar": "Implementiert die neueste Version der Spezifikation.",
-        "health_healthy": "Könnte von Version %{current_version} auf %{target_version} aktualisiert werden.",
-        "health_needs_attention": "Sollte von Version %{current_version} auf %{target_version} aktualisiert werden.",
+        "health_healthy": "Könnte aktualisiert werden, um das Feature task_ids hinzuzufügen.",
+        "health_needs_attention": "Sollte aktualisiert werden, um das Feature results_per_test hinzuzufügen.",
         "health_missing": "Der Test-Runner wurde noch nicht implementiert.",
         "iterations_tested": {
           "one": "1 Iteration wurde getestet.",

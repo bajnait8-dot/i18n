@@ -1633,8 +1633,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "El test runner de %{track_title}",
         "health_exemplar": "Implementa la última versión de la especificación.",
-        "health_healthy": "Se podría actualizar de la versión %{current_version} a la %{target_version}.",
-        "health_needs_attention": "Debería actualizarse de la versión %{current_version} a la %{target_version}.",
+        "health_healthy": "Se podría actualizar para añadir la funcionalidad task_ids.",
+        "health_needs_attention": "Debería actualizarse para añadir la funcionalidad results_per_test.",
         "health_missing": "El test runner aún no se ha implementado.",
         "iterations_tested": {
           "one": "Se ha probado 1 iteración.",
@@ -1689,7 +1689,10 @@
         "test_run_pass_rate_label": "Tasa de ejecuciones correctas",
         "test_run_fail_rate_label": "Tasa de ejecuciones fallidas",
         "test_run_error_rate_label": "Tasa de ejecuciones con errores",
-        "test_runner_heading": "Test Runner"
+        "test_runner_heading": "Test Runner",
+        "test_features_label": "Funcionalidades de prueba:",
+        "program_features_label": "Funcionalidades del programa:",
+        "no_features": "Ninguna"
       },
       "index_test_runner": {
         "test_runner_heading": "Ejecutor de pruebas",
@@ -1703,7 +1706,10 @@
         "total_test_runner_runs_label": "Ejecuciones totales del ejecutor de pruebas",
         "test_run_pass_rate_label": "Tasa de ejecuciones correctas",
         "test_run_fail_rate_label": "Tasa de ejecuciones fallidas",
-        "test_run_error_rate_label": "Tasa de ejecuciones con errores"
+        "test_run_error_rate_label": "Tasa de ejecuciones con errores",
+        "test_features_label": "Funcionalidades de prueba:",
+        "program_features_label": "Funcionalidades del programa:",
+        "no_features": "Ninguna"
       },
       "show_syllabus": {
         "concepts_taught_summary": "%{count} conceptos impartidos",

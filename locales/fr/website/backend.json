@@ -1247,7 +1247,10 @@
         "total_test_runner_runs_label": "Nombre total d'exécutions de l'exécuteur de tests",
         "test_run_pass_rate_label": "Taux de réussite des exécutions de tests",
         "test_run_fail_rate_label": "Taux d'échec des exécutions de tests",
-        "test_run_error_rate_label": "Taux d'erreur des exécutions de tests"
+        "test_run_error_rate_label": "Taux d'erreur des exécutions de tests",
+        "test_features_label": "Fonctionnalités des tests :",
+        "program_features_label": "Fonctionnalités du programme :",
+        "no_features": "Aucune"
       },
       "syllabus_tooltip": {
         "feedback": {
@@ -1348,8 +1351,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "L'exécuteur de tests %{track_title}",
         "health_exemplar": "Implémente la dernière version de la spécification.",
-        "health_healthy": "Pourrait être mis à jour de la version %{current_version} vers la version %{target_version}.",
-        "health_needs_attention": "Devrait être mis à jour de la version %{current_version} vers la version %{target_version}.",
+        "health_healthy": "Pourrait être mis à jour pour ajouter la fonctionnalité task_ids.",
+        "health_needs_attention": "Devrait être mis à jour pour ajouter la fonctionnalité results_per_test.",
         "health_missing": "L'exécuteur de tests n'a pas encore été implémenté.",
         "iterations_tested": {
           "one": "1 itération a été testée.",
@@ -1475,7 +1478,10 @@
         "total_test_runner_runs_label": "Nombre total d'exécutions de l'exécuteur de tests",
         "test_run_pass_rate_label": "Taux de réussite des exécutions de tests",
         "test_run_fail_rate_label": "Taux d'échec des exécutions de tests",
-        "test_run_error_rate_label": "Taux d'erreur des exécutions de tests"
+        "test_run_error_rate_label": "Taux d'erreur des exécutions de tests",
+        "test_features_label": "Fonctionnalités des tests :",
+        "program_features_label": "Fonctionnalités du programme :",
+        "no_features": "Aucune"
       }
     },
     "show": {

@@ -182,7 +182,10 @@
         "total_test_runner_runs_label": "測試執行器總執行次數",
         "test_run_pass_rate_label": "測試執行通過率",
         "test_run_fail_rate_label": "測試執行失敗率",
-        "test_run_error_rate_label": "測試執行錯誤率"
+        "test_run_error_rate_label": "測試執行錯誤率",
+        "test_features_label": "測試功能：",
+        "program_features_label": "程式功能：",
+        "no_features": "無"
       },
       "show_practice_exercises": {
         "synced_repo_label": "已同步的主要儲存庫：",
@@ -226,8 +229,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "%{track_title} 測試執行器",
         "health_exemplar": "實作了最新版的規格。",
-        "health_healthy": "可以從版本 %{current_version} 升級到 %{target_version}。",
-        "health_needs_attention": "應該從版本 %{current_version} 升級到 %{target_version}。",
+        "health_healthy": "可以升級以加入 task_ids 功能。",
+        "health_needs_attention": "應該升級以加入 results_per_test 功能。",
         "health_missing": "測試執行器尚未實作。",
         "iterations_tested": {
           "other": "已測試 %{count} 個疊代。"
@@ -368,7 +371,10 @@
         "total_test_runner_runs_label": "測試執行器總執行次數",
         "test_run_pass_rate_label": "測試執行通過率",
         "test_run_fail_rate_label": "測試執行失敗率",
-        "test_run_error_rate_label": "測試執行錯誤率"
+        "test_run_error_rate_label": "測試執行錯誤率",
+        "test_features_label": "測試功能：",
+        "program_features_label": "程式功能：",
+        "no_features": "無"
       }
     },
     "concepts": {

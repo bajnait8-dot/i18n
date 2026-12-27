@@ -710,8 +710,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "%{track_title} 테스트 러너",
         "health_exemplar": "최신 버전의 명세를 구현했어요.",
-        "health_healthy": "버전 %{current_version}에서 %{target_version}으로 업그레이드할 수 있어요.",
-        "health_needs_attention": "버전 %{current_version}에서 %{target_version}으로 업그레이드해야 해요.",
+        "health_healthy": "task_ids 기능을 추가하도록 업그레이드할 수 있어요.",
+        "health_needs_attention": "results_per_test 기능을 추가하도록 업그레이드해야 해요.",
         "health_missing": "테스트 러너가 아직 구현되지 않았어요.",
         "iterations_tested": {
           "other": "이터레이션 %{count}개가 테스트되었어요."
@@ -808,7 +808,10 @@
         "total_test_runner_runs_label": "전체 Test Runner 실행 횟수",
         "test_run_pass_rate_label": "테스트 실행 통과율",
         "test_run_fail_rate_label": "테스트 실행 실패율",
-        "test_run_error_rate_label": "테스트 실행 오류율"
+        "test_run_error_rate_label": "테스트 실행 오류율",
+        "test_features_label": "테스트 기능:",
+        "program_features_label": "프로그램 기능:",
+        "no_features": "없음"
       },
       "index_test_runner": {
         "test_runner_heading": "Test Runner",
@@ -822,7 +825,10 @@
         "total_test_runner_runs_label": "전체 Test Runner 실행 횟수",
         "test_run_pass_rate_label": "테스트 실행 통과율",
         "test_run_fail_rate_label": "테스트 실행 실패율",
-        "test_run_error_rate_label": "테스트 실행 오류율"
+        "test_run_error_rate_label": "테스트 실행 오류율",
+        "test_features_label": "테스트 기능:",
+        "program_features_label": "프로그램 기능:",
+        "no_features": "없음"
       },
       "analyzer_tooltip": {
         "analyzer_title": "%{track_title} 분석기",

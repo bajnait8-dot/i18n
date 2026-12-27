@@ -2006,7 +2006,10 @@
         "total_test_runner_runs_label": "کل اجراهای تست‌رانر",
         "test_run_pass_rate_label": "نرخ موفقیت اجرای تست",
         "test_run_fail_rate_label": "نرخ شکست اجرای تست",
-        "test_run_error_rate_label": "نرخ خطای اجرای تست"
+        "test_run_error_rate_label": "نرخ خطای اجرای تست",
+        "test_features_label": "قابلیت‌های Test:",
+        "program_features_label": "قابلیت‌های برنامه:",
+        "no_features": "هیچ‌کدام"
       },
       "index_practice_exercises": {
         "find_out_more_link": "اطلاعات بیشتر.",
@@ -2178,7 +2181,10 @@
         "total_test_runner_runs_label": "کل اجراهای تست‌رانر",
         "test_run_pass_rate_label": "نرخ موفقیت اجرای تست",
         "test_run_fail_rate_label": "نرخ شکست اجرای تست",
-        "test_run_error_rate_label": "نرخ خطای اجرای تست"
+        "test_run_error_rate_label": "نرخ خطای اجرای تست",
+        "test_features_label": "قابلیت‌های Test:",
+        "program_features_label": "قابلیت‌های برنامه:",
+        "no_features": "هیچ‌کدام"
       },
       "index_syllabus": {
         "syllabus_heading": "سرفصل %{track_title}",
@@ -2199,8 +2205,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "تست‌رانر %{track_title}",
         "health_exemplar": "آخرین نسخه‌ی مشخصات را پیاده‌سازی می‌کند.",
-        "health_healthy": "می‌توان آن را از نسخه‌ی %{current_version} به نسخه‌ی %{target_version} ارتقا داد.",
-        "health_needs_attention": "باید آن را از نسخه‌ی %{current_version} به نسخه‌ی %{target_version} ارتقا داد.",
+        "health_healthy": "می‌توان آن را ارتقا داد تا قابلیت `task_ids` اضافه شود.",
+        "health_needs_attention": "باید آن را ارتقا داد تا قابلیت `results_per_test` اضافه شود.",
         "health_missing": "تست‌رانر هنوز پیاده‌سازی نشده است.",
         "iterations_tested": {
           "one": "۱ تکرار آزمایش شده است.",

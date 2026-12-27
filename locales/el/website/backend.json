@@ -1345,8 +1345,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "Ο test runner της γλώσσας %{track_title}",
         "health_exemplar": "Υλοποιεί την τελευταία έκδοση της προδιαγραφής.",
-        "health_healthy": "Μπορεί να αναβαθμιστεί από την έκδοση %{current_version} στην έκδοση %{target_version}.",
-        "health_needs_attention": "Πρέπει να αναβαθμιστεί από την έκδοση %{current_version} στην έκδοση %{target_version}.",
+        "health_healthy": "Μπορεί να αναβαθμιστεί ώστε να προστεθεί η δυνατότητα task_ids.",
+        "health_needs_attention": "Πρέπει να αναβαθμιστεί ώστε να προστεθεί η δυνατότητα results_per_test.",
         "health_missing": "Ο test runner δεν έχει υλοποιηθεί ακόμη.",
         "iterations_tested": {
           "one": "1 επανάληψη έχει δοκιμαστεί.",
@@ -1389,7 +1389,10 @@
         "total_test_runner_runs_label": "Σύνολο εκτελέσεων του Test Runner",
         "test_run_pass_rate_label": "Ποσοστό επιτυχίας εκτελέσεων",
         "test_run_fail_rate_label": "Ποσοστό αποτυχίας εκτελέσεων",
-        "test_run_error_rate_label": "Ποσοστό σφαλμάτων εκτέλεσης δοκιμών"
+        "test_run_error_rate_label": "Ποσοστό σφαλμάτων εκτέλεσης δοκιμών",
+        "test_features_label": "Δυνατότητες τεστ:",
+        "program_features_label": "Δυνατότητες προγράμματος:",
+        "no_features": "Καμία"
       },
       "index_test_runner": {
         "test_runner_heading": "Εκτελεστής Τεστ",
@@ -1403,7 +1406,10 @@
         "total_test_runner_runs_label": "Σύνολο εκτελέσεων του Εκτελεστή Δοκιμών",
         "test_run_pass_rate_label": "Ποσοστό επιτυχίας εκτέλεσης δοκιμών",
         "test_run_fail_rate_label": "Ποσοστό αποτυχίας εκτέλεσης δοκιμών",
-        "test_run_error_rate_label": "Ποσοστό σφαλμάτων εκτέλεσης δοκιμών"
+        "test_run_error_rate_label": "Ποσοστό σφαλμάτων εκτέλεσης δοκιμών",
+        "test_features_label": "Δυνατότητες τεστ:",
+        "program_features_label": "Δυνατότητες προγράμματος:",
+        "no_features": "Καμία"
       }
     },
     "concepts": {

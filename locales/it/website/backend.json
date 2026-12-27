@@ -182,7 +182,10 @@
         "total_test_runner_runs_label": "Esecuzioni totali dei Test Runner",
         "test_run_pass_rate_label": "Percentuale di esecuzioni di test superate",
         "test_run_fail_rate_label": "Percentuale di esecuzioni di test fallite",
-        "test_run_error_rate_label": "Percentuale di esecuzioni di test con errori"
+        "test_run_error_rate_label": "Percentuale di esecuzioni di test con errori",
+        "test_features_label": "Funzionalità dei test:",
+        "program_features_label": "Funzionalità del programma:",
+        "no_features": "Nessuna"
       },
       "index_practice_exercises": {
         "find_out_more_link": "Scopri di più.",
@@ -267,7 +270,10 @@
         "total_test_runner_runs_label": "Esecuzioni totali dei Test Runner",
         "test_run_pass_rate_label": "Percentuale di esecuzioni di test superate",
         "test_run_fail_rate_label": "Percentuale di esecuzioni di test fallite",
-        "test_run_error_rate_label": "Percentuale di esecuzioni di test con errori"
+        "test_run_error_rate_label": "Percentuale di esecuzioni di test con errori",
+        "test_features_label": "Funzionalità dei test:",
+        "program_features_label": "Funzionalità del programma:",
+        "no_features": "Nessuna"
       },
       "analyzer_tooltip": {
         "analyzer_title": "L'analizzatore di %{track_title}",
@@ -334,8 +340,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "Il test runner di %{track_title}",
         "health_exemplar": "Implementa l'ultima versione della specifica.",
-        "health_healthy": "Potrebbe essere aggiornato dalla versione %{current_version} alla versione %{target_version}.",
-        "health_needs_attention": "Dovrebbe essere aggiornato dalla versione %{current_version} alla versione %{target_version}.",
+        "health_healthy": "Potrebbe essere aggiornato per aggiungere la funzionalità task_ids.",
+        "health_needs_attention": "Dovrebbe essere aggiornato per aggiungere la funzionalità results_per_test.",
         "health_missing": "Il test runner non è ancora stato implementato.",
         "iterations_tested": {
           "one": "1 iterazione è stata testata.",

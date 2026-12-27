@@ -1293,7 +1293,10 @@
         "test_run_pass_rate_label": "テスト実行の合格率",
         "test_run_fail_rate_label": "テスト実行の失敗率",
         "test_run_error_rate_label": "テスト実行のエラー率",
-        "test_runner_heading": "テストランナー"
+        "test_runner_heading": "テストランナー",
+        "test_features_label": "テスト機能：",
+        "program_features_label": "プログラム機能：",
+        "no_features": "なし"
       },
       "index_test_runner": {
         "test_runner_heading": "テストランナー",
@@ -1307,7 +1310,10 @@
         "total_test_runner_runs_label": "テストランナーの総実行回数",
         "test_run_pass_rate_label": "テスト実行の合格率",
         "test_run_fail_rate_label": "テスト実行の失敗率",
-        "test_run_error_rate_label": "テスト実行のエラー率"
+        "test_run_error_rate_label": "テスト実行のエラー率",
+        "test_features_label": "テスト機能：",
+        "program_features_label": "プログラム機能：",
+        "no_features": "なし"
       },
       "show_practice_exercises": {
         "synced_repo_label": "同期済みのメインリポジトリ：",
@@ -1351,8 +1357,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "%{track_title}のテストランナー",
         "health_exemplar": "仕様の最新バージョンに対応しています。",
-        "health_healthy": "バージョン%{current_version}から%{target_version}にアップグレードできます。",
-        "health_needs_attention": "バージョン%{current_version}から%{target_version}にアップグレードする必要があります。",
+        "health_healthy": "task_ids機能を追加するためにアップグレードできます。",
+        "health_needs_attention": "results_per_test機能を追加するためにアップグレードする必要があります。",
         "health_missing": "テストランナーはまだ実装されていません。",
         "iterations_tested": {
           "other": "%{count}件のイテレーションがテストされています。"

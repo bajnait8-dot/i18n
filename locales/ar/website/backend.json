@@ -1640,7 +1640,10 @@
         "test_run_pass_rate_label": "معدل نجاح تشغيلات الاختبار",
         "test_run_fail_rate_label": "معدل فشل تشغيلات الاختبار",
         "test_run_error_rate_label": "معدل أخطاء تشغيلات الاختبار",
-        "test_runner_heading": "مشغّل الاختبارات"
+        "test_runner_heading": "مشغّل الاختبارات",
+        "test_features_label": "ميزات الاختبار:",
+        "program_features_label": "ميزات البرنامج:",
+        "no_features": "لا شيء"
       },
       "index_test_runner": {
         "test_runner_heading": "مشغّل الاختبارات",
@@ -1654,7 +1657,10 @@
         "total_test_runner_runs_label": "إجمالي تشغيلات مشغّل الاختبارات",
         "test_run_pass_rate_label": "معدل نجاح تشغيلات الاختبار",
         "test_run_fail_rate_label": "معدل فشل تشغيلات الاختبار",
-        "test_run_error_rate_label": "معدل أخطاء تشغيلات الاختبار"
+        "test_run_error_rate_label": "معدل أخطاء تشغيلات الاختبار",
+        "test_features_label": "ميزات الاختبار:",
+        "program_features_label": "ميزات البرنامج:",
+        "no_features": "لا شيء"
       },
       "show_syllabus": {
         "concepts_taught_summary": "تدريس %{count} من المفاهيم",
@@ -1760,8 +1766,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "مشغّل اختبارات %{track_title}",
         "health_exemplar": "يُنفّذ أحدث إصدار من المواصفة.",
-        "health_healthy": "يمكن ترقيته من الإصدار %{current_version} إلى الإصدار %{target_version}.",
-        "health_needs_attention": "ينبغي ترقيته من الإصدار %{current_version} إلى الإصدار %{target_version}.",
+        "health_healthy": "يمكن ترقيته لإضافة ميزة task_ids.",
+        "health_needs_attention": "ينبغي ترقيته لإضافة ميزة results_per_test.",
         "health_missing": "لم يُنفَّذ مشغّل الاختبارات بعد.",
         "iterations_tested": {
           "zero": "لم تُختبَر أي نسخة.",

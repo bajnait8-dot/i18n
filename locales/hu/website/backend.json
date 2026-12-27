@@ -1443,8 +1443,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "A(z) %{track_title} tesztfuttató",
         "health_exemplar": "A specifikáció legújabb verzióját valósítja meg.",
-        "health_healthy": "Frissíthető a(z) %{current_version} verzióról a(z) %{target_version} verzióra.",
-        "health_needs_attention": "Frissíteni kellene a(z) %{current_version} verzióról a(z) %{target_version} verzióra.",
+        "health_healthy": "Frissíthető, hogy tartalmazza a task_ids funkciót.",
+        "health_needs_attention": "Frissíteni kellene, hogy tartalmazza a results_per_test funkciót.",
         "health_missing": "A tesztfuttató még nincs megvalósítva.",
         "iterations_tested": {
           "one": "1 iterációt teszteltek.",
@@ -1598,7 +1598,10 @@
         "total_test_runner_runs_label": "Tesztfuttató-futtatások összesen",
         "test_run_pass_rate_label": "Sikeres tesztfuttatások aránya",
         "test_run_fail_rate_label": "Sikertelen tesztfuttatások aránya",
-        "test_run_error_rate_label": "Hibás tesztfuttatások aránya"
+        "test_run_error_rate_label": "Hibás tesztfuttatások aránya",
+        "test_features_label": "Tesztfunkciók:",
+        "program_features_label": "Programfunkciók:",
+        "no_features": "Nincs"
       },
       "index_test_runner": {
         "test_runner_heading": "Tesztfuttató",
@@ -1612,7 +1615,10 @@
         "total_test_runner_runs_label": "Tesztfuttató-futtatások összesen",
         "test_run_pass_rate_label": "Sikeres tesztfuttatások aránya",
         "test_run_fail_rate_label": "Sikertelen tesztfuttatások aránya",
-        "test_run_error_rate_label": "Hibás tesztfuttatások aránya"
+        "test_run_error_rate_label": "Hibás tesztfuttatások aránya",
+        "test_features_label": "Tesztfunkciók:",
+        "program_features_label": "Programfunkciók:",
+        "no_features": "Nincs"
       }
     },
     "about": {

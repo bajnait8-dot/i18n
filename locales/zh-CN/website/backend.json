@@ -785,7 +785,10 @@
         "total_test_runner_runs_label": "测试运行器运行总次数",
         "test_run_pass_rate_label": "测试运行通过率",
         "test_run_fail_rate_label": "测试运行失败率",
-        "test_run_error_rate_label": "测试运行错误率"
+        "test_run_error_rate_label": "测试运行错误率",
+        "test_features_label": "测试功能：",
+        "program_features_label": "程序功能：",
+        "no_features": "无"
       },
       "index_practice_exercises": {
         "find_out_more_link": "了解更多。",
@@ -945,7 +948,10 @@
         "total_test_runner_runs_label": "测试运行器运行总次数",
         "test_run_pass_rate_label": "测试运行通过率",
         "test_run_fail_rate_label": "测试运行失败率",
-        "test_run_error_rate_label": "测试运行错误率"
+        "test_run_error_rate_label": "测试运行错误率",
+        "test_features_label": "测试功能：",
+        "program_features_label": "程序功能：",
+        "no_features": "无"
       },
       "index_syllabus": {
         "syllabus_heading": "%{track_title} 教学大纲",
@@ -966,8 +972,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "%{track_title} 测试运行器",
         "health_exemplar": "实现了规范的最新版本。",
-        "health_healthy": "可以从版本 %{current_version} 升级到 %{target_version}。",
-        "health_needs_attention": "应当从版本 %{current_version} 升级到 %{target_version}。",
+        "health_healthy": "可以升级以添加 task_ids 功能。",
+        "health_needs_attention": "应当升级以添加 results_per_test 功能。",
         "health_missing": "测试运行器尚未实现。",
         "iterations_tested": {
           "other": "%{count} 次迭代已测试。"

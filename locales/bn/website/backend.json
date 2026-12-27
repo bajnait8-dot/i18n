@@ -691,7 +691,10 @@
         "total_test_runner_runs_label": "মোট টেস্ট রানার রান",
         "test_run_pass_rate_label": "টেস্ট রান পাসের হার",
         "test_run_fail_rate_label": "টেস্ট রান ফেলের হার",
-        "test_run_error_rate_label": "টেস্ট রান এররের হার"
+        "test_run_error_rate_label": "টেস্ট রান এররের হার",
+        "test_features_label": "টেস্ট ফিচার:",
+        "program_features_label": "প্রোগ্রাম ফিচার:",
+        "no_features": "কোনোটিই নেই"
       },
       "analyzer_tooltip": {
         "comments_made": {
@@ -805,8 +808,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "%{track_title} টেস্ট রানার",
         "health_exemplar": "স্পেকের সর্বশেষ ভার্সনটি ইমপ্লিমেন্ট করা হয়েছে।",
-        "health_healthy": "%{current_version} ভার্সন থেকে %{target_version} ভার্সনে আপগ্রেড করা যেতে পারে।",
-        "health_needs_attention": "%{current_version} ভার্সন থেকে %{target_version} ভার্সনে আপগ্রেড করা উচিত।",
+        "health_healthy": "task_ids ফিচার যোগ করতে এটি আপগ্রেড করা যেতে পারে।",
+        "health_needs_attention": "results_per_test ফিচার যোগ করতে এটি আপগ্রেড করা উচিত।",
         "health_missing": "টেস্ট রানারটি এখনো ইমপ্লিমেন্ট করা হয়নি।",
         "iterations_tested": {
           "one": "১টি ইটারেশন টেস্ট করা হয়েছে।",
@@ -890,7 +893,10 @@
         "total_test_runner_runs_label": "মোট টেস্ট রানার রান",
         "test_run_pass_rate_label": "টেস্ট রান পাসের হার",
         "test_run_fail_rate_label": "টেস্ট রান ফেলের হার",
-        "test_run_error_rate_label": "টেস্ট রান এররের হার"
+        "test_run_error_rate_label": "টেস্ট রান এররের হার",
+        "test_features_label": "টেস্ট ফিচার:",
+        "program_features_label": "প্রোগ্রাম ফিচার:",
+        "no_features": "কোনোটিই নেই"
       }
     },
     "show": {

@@ -651,8 +651,8 @@
       "test_runner_tooltip": {
         "test_runner_heading": "%{track_title} टेस्ट रनर",
         "health_exemplar": "यह स्पेक का नवीनतम वर्शन लागू करता है।",
-        "health_healthy": "इसे वर्शन %{current_version} से %{target_version} तक अपग्रेड किया जा सकता है।",
-        "health_needs_attention": "इसे वर्शन %{current_version} से %{target_version} तक अपग्रेड किया जाना चाहिए।",
+        "health_healthy": "task_ids फीचर जोड़ने के लिए इसे अपग्रेड किया जा सकता है।",
+        "health_needs_attention": "results_per_test फीचर जोड़ने के लिए इसे अपग्रेड किया जाना चाहिए।",
         "health_missing": "टेस्ट रनर अभी तक लागू नहीं किया गया है।",
         "iterations_tested": {
           "one": "1 इटरेशन टेस्ट किया गया है।",
@@ -707,7 +707,10 @@
         "total_test_runner_runs_label": "टेस्ट रनर के कुल रन",
         "test_run_pass_rate_label": "टेस्ट रन की पास दर",
         "test_run_fail_rate_label": "टेस्ट रन की फेल दर",
-        "test_run_error_rate_label": "टेस्ट रन की एरर दर"
+        "test_run_error_rate_label": "टेस्ट रन की एरर दर",
+        "test_features_label": "टेस्ट फीचर:",
+        "program_features_label": "प्रोग्राम फीचर:",
+        "no_features": "कोई नहीं"
       },
       "analyzer_tooltip": {
         "comments_made": {
@@ -789,7 +792,10 @@
         "total_test_runner_runs_label": "टेस्ट रनर के कुल रन",
         "test_run_pass_rate_label": "टेस्ट रन की पास दर",
         "test_run_fail_rate_label": "टेस्ट रन की फेल दर",
-        "test_run_error_rate_label": "टेस्ट रन की एरर दर"
+        "test_run_error_rate_label": "टेस्ट रन की एरर दर",
+        "test_features_label": "टेस्ट फीचर:",
+        "program_features_label": "प्रोग्राम फीचर:",
+        "no_features": "कोई नहीं"
       }
     },
     "exercises": {
