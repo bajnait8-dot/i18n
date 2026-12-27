@@ -736,7 +736,8 @@ This page is generated from [the index](../../json/zh-TW/docs.json) by `scripts/
 
 ### The Test Runner Interface (測試執行器介面)
 
-- `interface.md` ([English](https://github.com/exercism/docs/blob/main/building/tooling/test-runners/interface.md)): [Latest](../../../locales/zh-TW/content/5d/81/32df9e2c86712006c870b1ddc9d5898ce95d.md)
+- `interface.md` ([English](https://github.com/exercism/docs/blob/main/building/tooling/test-runners/interface.md)): [Latest](../../../locales/zh-TW/content/9d/af/6361ad1730182fbf6fca0321bbdbb5bdad87.md)
+  - [`5d8132df9e`](../../../locales/zh-TW/content/5d/81/32df9e2c86712006c870b1ddc9d5898ce95d.md)
 
 ### The Time-Keeper (計時員)
 

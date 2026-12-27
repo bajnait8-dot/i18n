@@ -736,7 +736,8 @@ This page is generated from [the index](../../json/pt-PT/docs.json) by `scripts/
 
 ### The Test Runner Interface (A interface do executor de testes)
 
-- `interface.md` ([English](https://github.com/exercism/docs/blob/main/building/tooling/test-runners/interface.md)): [Latest](../../../locales/pt-PT/content/5d/81/32df9e2c86712006c870b1ddc9d5898ce95d.md)
+- `interface.md` ([English](https://github.com/exercism/docs/blob/main/building/tooling/test-runners/interface.md)): [Latest](../../../locales/pt-PT/content/9d/af/6361ad1730182fbf6fca0321bbdbb5bdad87.md)
+  - [`5d8132df9e`](../../../locales/pt-PT/content/5d/81/32df9e2c86712006c870b1ddc9d5898ce95d.md)
 
 ### The Time-Keeper (O guardião do tempo)
 
