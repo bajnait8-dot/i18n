@@ -63,7 +63,8 @@ This page is generated from [the index](../../json/ja/red.json) by `scripts/buil
 
 - `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/ja/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/ja/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
-- `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ja/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/ja/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/ja/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Conway's Game of Life (コンウェイのライフゲーム)
 
@@ -72,7 +73,8 @@ This page is generated from [the index](../../json/ja/red.json) by `scripts/buil
 
 ### D&D Character (D&Dのキャラクター)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/ja/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/ja/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/ja/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/ja/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (ダーツ)
@@ -164,7 +166,8 @@ This page is generated from [the index](../../json/ja/red.json) by `scripts/buil
 
 ### POV (視点)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/ja/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/ja/content/32/f7/822d7ad99a1429476bdccdc63af95d17f31c.md)
+  - [`0fdeed2250`](../../../locales/ja/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
 
 ### Protein Translation (タンパク質の翻訳)
 
@@ -186,7 +189,8 @@ This page is generated from [the index](../../json/ja/red.json) by `scripts/buil
 
 ### Resistor Color Trio (抵抗器カラートリオ)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/ja/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/ja/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/ja/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (文字列の反転)
 
@@ -200,8 +204,10 @@ This page is generated from [the index](../../json/ja/red.json) by `scripts/buil
 
 ### Roman Numerals (ローマ数字)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/ja/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/ja/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/ja/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/ja/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/ja/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/ja/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (回転暗号)
 
@@ -218,12 +224,14 @@ This page is generated from [the index](../../json/ja/red.json) by `scripts/buil
 
 ### Secret Handshake (秘密の握手)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/ja/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/ja/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/ja/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/ja/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### SGF Parsing (SGF解析)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/ja/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/ja/content/08/31/75003fdddba7100891fb04a54094183e8cb7.md)
+  - [`edc8d6b188`](../../../locales/ja/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
 
 ### Simple Linked List (単純な連結リスト)
 
@@ -332,15 +340,18 @@ This page is generated from [the index](../../json/ja/red.json) by `scripts/buil
 
 ### ABOUT.md
 
-- `ABOUT.md` ([English](https://github.com/exercism/red/blob/main/docs/ABOUT.md)): [Latest](../../../locales/ja/content/26/0d/9ae3147b30e321794817d80175b64c29de56.md)
+- `ABOUT.md` ([English](https://github.com/exercism/red/blob/main/docs/ABOUT.md)): [Latest](../../../locales/ja/content/b2/3d/967f37a92d4456928a0920d231e8726c98b2.md)
+  - [`260d9ae314`](../../../locales/ja/content/26/0d/9ae3147b30e321794817d80175b64c29de56.md)
 
 ### How to learn Red (Redの学び方)
 
-- `LEARNING.md` ([English](https://github.com/exercism/red/blob/main/docs/LEARNING.md)): [Latest](../../../locales/ja/content/5c/74/eb5d2a15ae2e85ada21e8601291908a785ac.md)
+- `LEARNING.md` ([English](https://github.com/exercism/red/blob/main/docs/LEARNING.md)): [Latest](../../../locales/ja/content/b8/2b/0db9750e21eef7ee55545b1f17e6dbaf9e22.md)
+  - [`5c74eb5d2a`](../../../locales/ja/content/5c/74/eb5d2a15ae2e85ada21e8601291908a785ac.md)
 
 ### Installing Red locally (Redをローカルにインストールする)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/red/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/ja/content/97/da/8749d32922ebd3f078b09da4d5857c69adcf.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/red/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/ja/content/87/f4/784d65b13755ef9592178e0f4d6cce43f25f.md)
+  - [`97da8749d3`](../../../locales/ja/content/97/da/8749d32922ebd3f078b09da4d5857c69adcf.md)
 
 ### Testing on the Red track (Redトラックでのテスト)
 
@@ -348,7 +359,8 @@ This page is generated from [the index](../../json/ja/red.json) by `scripts/buil
 
 ### Useful Red resources (役に立つRedのリソース)
 
-- `RESOURCES.md` ([English](https://github.com/exercism/red/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/ja/content/d6/fb/52645a108081590ad4a3c0423fd1b23e737b.md)
+- `RESOURCES.md` ([English](https://github.com/exercism/red/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/ja/content/4e/ae/4beb98d15c25bcb8f825c8e8a148b18832f2.md)
+  - [`d6fb52645a`](../../../locales/ja/content/d6/fb/52645a108081590ad4a3c0423fd1b23e737b.md)
 
 ## Shared exercise docs
 

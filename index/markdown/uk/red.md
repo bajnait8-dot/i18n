@@ -63,7 +63,8 @@ This page is generated from [the index](../../json/uk/red.json) by `scripts/buil
 
 - `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/collatz-conjecture/.docs/instructions.md)): [Latest](../../../locales/uk/content/af/33/2a810f0f31aa1233e92bea57721d3025f4e0.md)
   - [`ba060483e4`](../../../locales/uk/content/ba/06/0483e4d45f77f20a8b048544aa5438022467.md)
-- `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/uk/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
+- `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/collatz-conjecture/.docs/introduction.md)): [Latest](../../../locales/uk/content/40/09/942af059319797763f5424d4cfb08e5aa5f3.md)
+  - [`c35bdeb67d`](../../../locales/uk/content/c3/5b/deb67dceef4bf9769dbbf473e841cdd068f2.md)
 
 ### Conway's Game of Life (Гра життя Конвея)
 
@@ -72,7 +73,8 @@ This page is generated from [the index](../../json/uk/red.json) by `scripts/buil
 
 ### D&D Character (Персонаж D&D)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/uk/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/dnd-character/.docs/instructions.md)): [Latest](../../../locales/uk/content/05/80/37575ca0f072b9194b11b567a5abeadbd404.md)
+  - [`e14e7949d6`](../../../locales/uk/content/e1/4e/7949d60df15f34f13fb04f45f77d59eaf9f7.md)
 - `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/dnd-character/.docs/introduction.md)): [Latest](../../../locales/uk/content/53/01/f61829de5444f758a53845f0c366a00aacdc.md)
 
 ### Darts (Дартс)
@@ -164,7 +166,8 @@ This page is generated from [the index](../../json/uk/red.json) by `scripts/buil
 
 ### POV (Точка зору)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/uk/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/pov/.docs/instructions.md)): [Latest](../../../locales/uk/content/32/f7/822d7ad99a1429476bdccdc63af95d17f31c.md)
+  - [`0fdeed2250`](../../../locales/uk/content/0f/de/ed2250f9472452d51b3978daa8bdc6523688.md)
 
 ### Protein Translation (Трансляція білків)
 
@@ -186,7 +189,8 @@ This page is generated from [the index](../../json/uk/red.json) by `scripts/buil
 
 ### Resistor Color Trio (Тріо кольорів резистора)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/uk/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/resistor-color-trio/.docs/instructions.md)): [Latest](../../../locales/uk/content/8e/f1/1628e00a8553579594981d7c31900f8c1835.md)
+  - [`1ac5cf5e9f`](../../../locales/uk/content/1a/c5/cf5e9fe0b7e589bf6cba0c31c2c8a0e98d7e.md)
 
 ### Reverse String (Перевернутий рядок)
 
@@ -200,8 +204,10 @@ This page is generated from [the index](../../json/uk/red.json) by `scripts/buil
 
 ### Roman Numerals (Римські цифри)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/uk/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
-- `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/uk/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/roman-numerals/.docs/instructions.md)): [Latest](../../../locales/uk/content/fe/28/f4d99ace840334fb8e1b022ffea2c36fe770.md)
+  - [`50e2f5bf1c`](../../../locales/uk/content/50/e2/f5bf1c668a66cff143097642a80dae9597d2.md)
+- `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/roman-numerals/.docs/introduction.md)): [Latest](../../../locales/uk/content/06/f4/84fe38a75497e4a5c12fc9e3eb153e5fa47e.md)
+  - [`6fd942fef3`](../../../locales/uk/content/6f/d9/42fef30f76ae037294b8fa382471665ffc2a.md)
 
 ### Rotational Cipher (Обертальний шифр)
 
@@ -218,12 +224,14 @@ This page is generated from [the index](../../json/uk/red.json) by `scripts/buil
 
 ### Secret Handshake (Таємне рукостискання)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/uk/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/secret-handshake/.docs/instructions.md)): [Latest](../../../locales/uk/content/5a/2b/229d46c71ef7fb2e00c264c0e4ab47a9f176.md)
+  - [`d2120b9bf2`](../../../locales/uk/content/d2/12/0b9bf2e57109955caddbfc1646b9fcc8070e.md)
 - `introduction.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/secret-handshake/.docs/introduction.md)): [Latest](../../../locales/uk/content/17/6b/92e8cf395ab6d07a5d8ae60f86c73e4da085.md)
 
 ### SGF Parsing (Розбір SGF)
 
-- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/uk/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
+- `instructions.md` ([English](https://github.com/exercism/red/blob/main/exercises/practice/sgf-parsing/.docs/instructions.md)): [Latest](../../../locales/uk/content/08/31/75003fdddba7100891fb04a54094183e8cb7.md)
+  - [`edc8d6b188`](../../../locales/uk/content/ed/c8/d6b1888156a7c9480c8a16222c3a0e76c32b.md)
 
 ### Simple Linked List (Простий звʼязаний список)
 
@@ -332,15 +340,18 @@ This page is generated from [the index](../../json/uk/red.json) by `scripts/buil
 
 ### ABOUT.md
 
-- `ABOUT.md` ([English](https://github.com/exercism/red/blob/main/docs/ABOUT.md)): [Latest](../../../locales/uk/content/26/0d/9ae3147b30e321794817d80175b64c29de56.md)
+- `ABOUT.md` ([English](https://github.com/exercism/red/blob/main/docs/ABOUT.md)): [Latest](../../../locales/uk/content/b2/3d/967f37a92d4456928a0920d231e8726c98b2.md)
+  - [`260d9ae314`](../../../locales/uk/content/26/0d/9ae3147b30e321794817d80175b64c29de56.md)
 
 ### How to learn Red (Як вивчати Red)
 
-- `LEARNING.md` ([English](https://github.com/exercism/red/blob/main/docs/LEARNING.md)): [Latest](../../../locales/uk/content/5c/74/eb5d2a15ae2e85ada21e8601291908a785ac.md)
+- `LEARNING.md` ([English](https://github.com/exercism/red/blob/main/docs/LEARNING.md)): [Latest](../../../locales/uk/content/b8/2b/0db9750e21eef7ee55545b1f17e6dbaf9e22.md)
+  - [`5c74eb5d2a`](../../../locales/uk/content/5c/74/eb5d2a15ae2e85ada21e8601291908a785ac.md)
 
 ### Installing Red locally (Встановлення Red локально)
 
-- `INSTALLATION.md` ([English](https://github.com/exercism/red/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/uk/content/97/da/8749d32922ebd3f078b09da4d5857c69adcf.md)
+- `INSTALLATION.md` ([English](https://github.com/exercism/red/blob/main/docs/INSTALLATION.md)): [Latest](../../../locales/uk/content/87/f4/784d65b13755ef9592178e0f4d6cce43f25f.md)
+  - [`97da8749d3`](../../../locales/uk/content/97/da/8749d32922ebd3f078b09da4d5857c69adcf.md)
 
 ### Testing on the Red track (Тестування на треку Red)
 
@@ -348,7 +359,8 @@ This page is generated from [the index](../../json/uk/red.json) by `scripts/buil
 
 ### Useful Red resources (Корисні ресурси Red)
 
-- `RESOURCES.md` ([English](https://github.com/exercism/red/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/uk/content/d6/fb/52645a108081590ad4a3c0423fd1b23e737b.md)
+- `RESOURCES.md` ([English](https://github.com/exercism/red/blob/main/docs/RESOURCES.md)): [Latest](../../../locales/uk/content/4e/ae/4beb98d15c25bcb8f825c8e8a148b18832f2.md)
+  - [`d6fb52645a`](../../../locales/uk/content/d6/fb/52645a108081590ad4a3c0423fd1b23e737b.md)
 
 ## Shared exercise docs
 
